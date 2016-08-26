@@ -1,5 +1,5 @@
-* Lecture slides
 
-* Notes
-
-* Problem sets
+* [[Home]]
+* [[Lecture slides]]
+* [[Notes]]
+* [[Problem sets]]
