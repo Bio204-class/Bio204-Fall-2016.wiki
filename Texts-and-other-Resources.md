@@ -6,3 +6,7 @@
 * Motulsky, H. 2015. Essential biostatistics: A nonmathematical approach.
 
 * [Nature Methods, Points of Significance](http://www.nature.com/collections/qghhqm/pointsofsignificance)
+
+## Additional resources
+
+* [Nature Methods, Points of View](http://blogs.nature.com/methagora/2013/07/data-visualization-points-of-view.html)
