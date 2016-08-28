@@ -6,6 +6,6 @@
 
 * [[Lectures slides]]
 
-* [[Notes]]
-
 * [[Problem sets]]
+
+* [[Notes]]
