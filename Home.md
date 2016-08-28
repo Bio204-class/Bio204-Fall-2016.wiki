@@ -4,7 +4,7 @@
 
 * [[Texts and Other Resources]]
 
-* [[Lectures slides]]
+* [[Lecture slides]]
 
 * [[Problem sets]]
 
