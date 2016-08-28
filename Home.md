@@ -2,6 +2,8 @@
 
 * [Syllabus](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/2016_Fall_Bio204_Syllabus.pdf)
 
+* [[Texts and other Resources]]
+
 * [[Lectures slides]]
 
 * [[Notes]]
