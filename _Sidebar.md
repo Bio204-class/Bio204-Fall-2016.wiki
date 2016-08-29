@@ -1,6 +1,6 @@
 
 * [[Home]]
 * [[Texts and Other Resources]]
-* [[Lecture slides]]
+* [[Lecture slides and notes]]
 * [[Notes]]
 * [[Problem sets]]
