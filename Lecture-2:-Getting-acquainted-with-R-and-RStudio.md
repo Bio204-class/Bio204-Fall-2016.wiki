@@ -1,7 +1,9 @@
 ## Outline of class session
 
 1. Accessing a cloud hosted version of R/RStudio
+
 #. Getting oriented in RStudio
+
 #. Accessing the help system in R
 #. Basic data types in R
 #. Mathematical operators in R
