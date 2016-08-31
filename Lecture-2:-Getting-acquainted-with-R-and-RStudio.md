@@ -1,5 +1,5 @@
 ## Slides
-* [Slides: Lecture 02]()
+* [Slides: Lecture 02](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/slides/slides-R-intro.pdf)
 
 ## Hands-on
 * [Hands-on Exercises]()
