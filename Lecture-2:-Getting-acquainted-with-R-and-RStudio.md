@@ -4,3 +4,16 @@
 1. Point your browser to: https://vm-manage.oit.duke.edu . You'll need your NetID and password to log on.
 2. Choose the "Docker" link in the upper right corner
 3. From the list of Docker Containers, under "RStudio" follow the link that says "Click here to log in".  This will open an RStudio session in your browser, that points to your own personal cloud hosted instance of RStudio.
+
+## Installing R and RStudio locally on your computer
+
+It's convenient to have access to the OIT managed version of RStudio, but you'll (probably) get better performance if you install it locally on your own machine.  This also insures that you can still use R/RStudio if there's a problem with OIT's cloud hosting.
+
+1. First install R -- you can download the appropriate R package for your operating system at one of the following links:
+   - http://cran.stat.ucla.edu
+   - https://cran.cnr.berkeley.edu
+   - https://mirrors.nics.utk.edu/cran/
+
+It is sufficient to start with the "base" packages.
+
+2.  
