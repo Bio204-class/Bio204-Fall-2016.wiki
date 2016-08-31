@@ -2,7 +2,7 @@
 * [Slides: Lecture 02](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/slides/slides-R-intro.pdf)
 
 ## Hands-on
-* [Hands-on Exercises]()
+* [Hands-on Exercises](https://bio204-class.github.io/Bio204-Fall-2016/getting-your-feet-wet-with-R.html)
 
 
 ## Accessing R/RStudio on VM-Manage
