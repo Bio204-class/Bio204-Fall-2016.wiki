@@ -1,6 +1,11 @@
+## Slides
 * [Slides: Lecture 02]()
-* [Hands on Exercises]()
-* Accessing a cloud hosted version of R/RStudio
+
+## Hands-on
+* [Hands-on Exercises]()
+
+
+## Accessing R/RStudio on VM-Manage
    - Point your browser to: https://vm-manage.oit.duke.edu . You'll need your NetID and password to log on.
    - Choose the "Docker" link in the upper right corner
    - From the list of Docker Containers, under "RStudio" follow the link that says "Click here to log in".  This will open an RStudio session in your browser, that points to your own personal cloud hosted instance of RStudio.
@@ -10,7 +15,7 @@
 
 
 
-# Homework Assignment: Installing R and RStudio on your computer
+## Homework Assignment: Installing R and RStudio on your computer
 
 It's convenient to have access to the OIT managed version of RStudio, but you'll (probably) get better performance if you install it locally on your own machine.  This also insures that you can still use R/RStudio if there's a problem with OIT's cloud hosting.
 
