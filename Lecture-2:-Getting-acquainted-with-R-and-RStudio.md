@@ -1,14 +1,12 @@
 ## Outline of class session
 
 1. Accessing a cloud hosted version of R/RStudio
-
-#. Getting oriented in RStudio
-
-#. Accessing the help system in R
-#. Basic data types in R
-#. Mathematical operators in R
-#. Simple mathematical functions in R
-#. Introduction to R vectors
+1. Getting oriented in RStudio
+1. Accessing the help system in R
+1. Basic data types in R
+1. Mathematical operators in R
+1. Simple mathematical functions in R
+1. Introduction to R vectors
 
 
 ## Accessing RStudio from OIT's VM-Manage Site
