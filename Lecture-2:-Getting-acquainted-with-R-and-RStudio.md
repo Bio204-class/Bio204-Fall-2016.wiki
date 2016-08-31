@@ -2,9 +2,9 @@
 
 1. Accessing a cloud hosted version of R/RStudio
 
-   a. Point your browser to: https://vm-manage.oit.duke.edu . You'll need your NetID and password to log on.
-   b. Choose the "Docker" link in the upper right corner
-   c. From the list of Docker Containers, under "RStudio" follow the link that says "Click here to log in".  This will open an RStudio session in your browser, that points to your own personal cloud hosted instance of RStudio.
+   a) Point your browser to: https://vm-manage.oit.duke.edu . You'll need your NetID and password to log on.
+   b) Choose the "Docker" link in the upper right corner
+   c) From the list of Docker Containers, under "RStudio" follow the link that says "Click here to log in".  This will open an RStudio session in your browser, that points to your own personal cloud hosted instance of RStudio.
 
 1. Getting oriented in RStudio
 1. Accessing the help system in R
