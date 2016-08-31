@@ -10,7 +10,7 @@
   - Orient yourself to the different panes (subwindows)
   - Learn how to customize the look and feel of RStudio to fit your needs
   - Learn how to upload a file to your RStudio Docker instance.
-    + Use this file [https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/anscombe.csv](anscombe.csv)
+    + Use this file [anscombe.csv](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/anscombe.csv
 
 ## Accessing the help system in R
 
