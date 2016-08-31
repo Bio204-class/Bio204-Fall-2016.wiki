@@ -6,7 +6,12 @@
    - Choose the "Docker" link in the upper right corner
    - From the list of Docker Containers, under "RStudio" follow the link that says "Click here to log in".  This will open an RStudio session in your browser, that points to your own personal cloud hosted instance of RStudio.
 
-1. Getting oriented in RStudio
+1. Getting oriented in RStudio  
+  - Orient yourself to the different panes (subwindows)
+  - Learn how to customize the look and feel of RStudio to fit your needs
+  - Learn how to upload a file to your RStudio Docker instance.
+    + Use this file [https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/anscombe.csv](anscombe.csv)
+
 1. Accessing the help system in R
 1. Basic data types in R
 1. Mathematical operators in R
