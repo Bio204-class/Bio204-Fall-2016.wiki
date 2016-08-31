@@ -5,7 +5,7 @@
 2. Choose the "Docker" link in the upper right corner
 3. From the list of Docker Containers, under "RStudio" follow the link that says "Click here to log in".  This will open an RStudio session in your browser, that points to your own personal cloud hosted instance of RStudio.
 
-## Installing R and RStudio locally on your computer
+## Installing R and RStudio on your computer
 
 It's convenient to have access to the OIT managed version of RStudio, but you'll (probably) get better performance if you install it locally on your own machine.  This also insures that you can still use R/RStudio if there's a problem with OIT's cloud hosting.
 
