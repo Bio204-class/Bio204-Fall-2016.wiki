@@ -2,7 +2,8 @@
 * [Hands-on Exercises](https://bio204-class.github.io/Bio204-Fall-2016/getting-your-feet-wet-R-part2.html)
 
 
-## Uploading data to your RStudio Docker instance
+## Uploading Data to your RStudio Docker Instance
+* [Uploading data to your RStudio container](https://bio204-class.github.io/Bio204-Fall-2016/uploading-files-to-Rstudio-docker.html)
 
 
 ## Reading Assignment
