@@ -1,5 +1,9 @@
 ## Hands-on
 * [Hands-on Exercises](https://bio204-class.github.io/Bio204-Fall-2016/getting-your-feet-wet-R-part2.html)
+  - More functions on vectors
+  - R Lists
+  - Writing your own functions
+  - Simple data input using CSV files
 
 
 ## Uploading Data to your RStudio Docker Instance
