@@ -4,3 +4,5 @@
 * [[Lecture 2: Getting acquainted with R and RStudio ]]
 
 * [[Lecture 3: More R basics ]]
+
+* [[Lecture 4: R Markdown, Packages, and Data Frames]]
