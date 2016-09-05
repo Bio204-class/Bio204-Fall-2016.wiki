@@ -8,6 +8,6 @@
 
 * [[Problem sets]]
 
-* [[Notes]]
-
 * [[Office Hours]]
+
+* [[Notes]]
