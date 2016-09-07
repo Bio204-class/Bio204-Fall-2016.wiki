@@ -6,3 +6,5 @@
 * [[Lecture 3: More R basics ]]
 
 * [[Lecture 4: R Markdown, Packages, and Data Frames]]
+
+* [[Lecture 5: Control flow statements and vectorization]]
