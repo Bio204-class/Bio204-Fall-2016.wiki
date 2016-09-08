@@ -7,5 +7,5 @@
 
 ## Problem Set 01
   * [Problem Set 01 R Markdown File](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/problem-sets/problem-set-01.Rmd)
-    - To save the R Markdown file locally,  right click and "Download linked file..."/"Save link as..." (or whatever the equivalent is on your browser and OS) and then place the file in whatever working directory you prefer.
+    - To save the R Markdown file locally,  right click and `Download linked file...`/`Save link as...` (or whatever the equivalent is on your browser and OS) and then place the file in whatever working directory you prefer.
   * DUE DATE: September 14, 2016 by 1:30pm
