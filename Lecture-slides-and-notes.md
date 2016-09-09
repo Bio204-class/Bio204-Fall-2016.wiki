@@ -8,3 +8,5 @@
 * [[Lecture 4: R Markdown, Packages, and Data Frames]]
 
 * [[Lecture 5: Control flow statements and vectorization]]
+
+* [[Lecture 6: Intro to visualization]]
