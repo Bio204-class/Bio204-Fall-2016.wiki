@@ -10,3 +10,5 @@
 * [[Lecture 5: Control flow statements and vectorization]]
 
 * [[Lecture 6: Intro to visualization]]
+
+* [[Lecture 7: Describing univariate distributions]]
