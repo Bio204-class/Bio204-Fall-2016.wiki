@@ -12,3 +12,5 @@
 * [[Lecture 6: Intro to visualization]]
 
 * [[Lecture 7: Describing univariate distributions]]
+
+* [[Lecture 8: Describing univariate distributions, continued]]
