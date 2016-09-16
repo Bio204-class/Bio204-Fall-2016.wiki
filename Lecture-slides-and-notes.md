@@ -14,3 +14,5 @@
 * [[Lecture 7: Describing univariate distributions]]
 
 * [[Lecture 8: Describing univariate distributions, continued]]
+
+* [[Lecture 9: Group work, univariate distributions]]
