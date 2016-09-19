@@ -15,6 +15,6 @@
 
 * [[Lecture 8: Describing univariate distributions, continued]]
 
-* [[Lecture 10:  Visualizing bivariate distributions]]
-
 * [[Lecture 9: Group work, univariate distributions]]
+
+* [[Lecture 10:  Visualizing bivariate distributions]]
