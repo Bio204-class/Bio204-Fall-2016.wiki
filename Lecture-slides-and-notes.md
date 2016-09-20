@@ -18,3 +18,5 @@
 * [[Lecture 9: Group work, univariate distributions]]
 
 * [[Lecture 10:  Visualizing bivariate distributions]]
+
+* [[Lecture 11: Introduction to regression]]
