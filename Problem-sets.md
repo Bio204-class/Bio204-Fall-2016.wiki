@@ -3,3 +3,5 @@
 To save the R Markdown file locally, I recommend you right click and "Download linked file..."/"Save link as..." (or whatever the equivalent is on your browser and OS) and then place the file in whatever working directory you prefer.
 
  * [Problem Set 1](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/problem-sets/problem-set-01.Rmd)
+
+ * [Problem Set 2](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/problem-sets/problem-set-02.Rmd)
