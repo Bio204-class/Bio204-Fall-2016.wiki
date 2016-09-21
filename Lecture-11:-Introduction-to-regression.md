@@ -1,5 +1,6 @@
 ## Hands-on
   * [Introduction to Regression](https://bio204-class.github.io/Bio204-Fall-2016/intro-regression.html)
+    - Also see this code example we developed in class to implement a [simple regression slope estimator](https://bio204-class.github.io/Bio204-Fall-2016/simple-regression-algorithm.html)
 
 
 ## Problem Set
