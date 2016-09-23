@@ -20,3 +20,5 @@
 * [[Lecture 10:  Visualizing bivariate distributions]]
 
 * [[Lecture 11: Introduction to regression]]
+
+* [[Lecture 12: Regression, cont]]
