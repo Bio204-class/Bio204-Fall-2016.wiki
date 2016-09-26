@@ -22,3 +22,5 @@
 * [[Lecture 11: Introduction to regression]]
 
 * [[Lecture 12: Regression, cont]]
+
+* [[Lecture 13: Multiple regression, Non-linear trends]]
