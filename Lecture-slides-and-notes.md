@@ -24,3 +24,5 @@
 * [[Lecture 12: Regression, cont]]
 
 * [[Lecture 13: Multiple regression, Non-linear trends]]
+
+* [[Lecture 14: 3D Visualization in R]]
