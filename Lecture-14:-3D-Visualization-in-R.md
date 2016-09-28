@@ -6,4 +6,4 @@
 
 ## Problem Set
 
-  * [Problem Set 23](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/problem-sets/problem-set-03.Rmd) -- due October 7, 2016
+  * [Problem Set 3](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/problem-sets/problem-set-03.Rmd) -- due October 7, 2016
