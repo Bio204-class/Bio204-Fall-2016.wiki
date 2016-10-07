@@ -28,3 +28,7 @@
 * [[Lecture 14: 3D Visualization in R]]
 
 * [[Lecture 15: Logistic Regression]]
+
+* [[Lecture 16: Introduction to Probability]]
+
+* [[Lecture 17: Probability, in-class problems]]
