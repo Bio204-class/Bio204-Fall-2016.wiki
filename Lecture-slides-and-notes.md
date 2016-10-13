@@ -32,3 +32,5 @@
 * [[Lecture 16: Introduction to Probability]]
 
 * [[Lecture 17: Probability, in-class problems]]
+
+* [[Lecture 18: Conditional Probability and Bayes Theorem]]
