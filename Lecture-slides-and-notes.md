@@ -34,3 +34,5 @@
 * [[Lecture 17: Probability, in-class problems]]
 
 * [[Lecture 18: Conditional Probability and Bayes Theorem]]
+
+* [[Lecture 19: Introduction to Simulation]]
