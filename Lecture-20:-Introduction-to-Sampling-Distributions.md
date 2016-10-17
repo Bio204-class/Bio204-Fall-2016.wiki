@@ -1,5 +1,5 @@
 ## Hands-on
-  * 
+  *  [Introduction to Sampling Distributions](https://bio204-class.github.io/Bio204-Fall-2016/intro-sampling-distributions)
 
 ## Readings
   * Motulsky, 
