@@ -36,3 +36,5 @@
 * [[Lecture 18: Conditional Probability and Bayes Theorem]]
 
 * [[Lecture 19: Introduction to Simulation]]
+
+* [[Lecture 20: Sampling Distributions]]
