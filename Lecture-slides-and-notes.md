@@ -37,4 +37,4 @@
 
 * [[Lecture 19: Introduction to Simulation]]
 
-* [[Lecture 20: Sampling Distributions]]
+* [[Lecture 20: Introduction to Sampling Distributions]]
