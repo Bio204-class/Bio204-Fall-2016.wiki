@@ -9,3 +9,6 @@
 ## Problem Set
 
   * [Problem Set 4](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/problem-sets/problem-set-04.Rmd) -- due October 24, 2016
+
+## Amusement of the day
+  * [WTF Visualizations](http://viz.wtf/)
