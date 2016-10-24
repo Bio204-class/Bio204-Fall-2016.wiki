@@ -38,3 +38,5 @@
 * [[Lecture 19: Introduction to Simulation]]
 
 * [[Lecture 20: Introduction to Sampling Distributions]]
+
+* [[Lecture 21: Introduction to Confidence Intervals]]
