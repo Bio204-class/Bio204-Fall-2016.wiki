@@ -40,3 +40,5 @@
 * [[Lecture 20: Introduction to Sampling Distributions]]
 
 * [[Lecture 21: Introduction to Confidence Intervals]]
+
+* [[Lecture 22: Normal Distribution]]
