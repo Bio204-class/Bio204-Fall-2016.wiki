@@ -45,4 +45,4 @@
 
 * [[Lecture 23: Normal Distn, Cont]]
 
-* [[Lecture 24: Confidence intervals cont, Intro to hypothesis testing]]
+* [[Lecture 24: Confidence interval continued, Intro to hypothesis testing]]
