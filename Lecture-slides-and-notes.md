@@ -44,3 +44,5 @@
 * [[Lecture 22: Normal Distribution]]
 
 * [[Lecture 23: Normal Distn, Cont]]
+
+* [[Lecture 24: Central Limit Theorem]]
