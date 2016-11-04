@@ -48,3 +48,5 @@
 * [[Lecture 24: Confidence intervals continued, Intro to hypothesis testing]]
 
 * [[Lecture 25: Intro to hypothesis testing, cont]]
+
+* [[Lecture 26: Simulating the sampling distribution of statistics other than the mean]]
