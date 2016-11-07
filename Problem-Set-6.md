@@ -1,3 +1,5 @@
+**DUE DATE: November 14, 2016**
+
 Read the following two editorial pieces from Nature and Nature Methods on the topic of p-values, and answer the questions below in your own words.  Make sure you follow scholarly citation standards if you quote text, or paraphrase ideas, in support of your answers.  However, I want to emphasize that I'm looking for your interpretation of what you've read.
  
  1. Nuzzo R. Scientific method: statistical errors. Nature. 2014 Feb 13;506(7487):150-2. doi: 10.1038/506150a. PubMed PMID: 24522584. http://www.nature.com/news/scientific-method-statistical-errors-1.14700
