@@ -7,5 +7,4 @@ Note that there are few concepts in this paper, such as statistical power, that 
  
  1. What are the problems that these article raise with respect to the use of p-values in reporting and interpretting scientific results?
  2. What alternatives to the use p-value are discussed? 
- 
-3. What specific assumptions or caveats with regarding to  the various statistical test that we have discussed in class, do you think are important to keep in mind when interpretting p-values?
+ 3. What specific assumptions or caveats with regarding to  the various statistical test that we have discussed in class, do you think are important to keep in mind when interpretting p-values?
