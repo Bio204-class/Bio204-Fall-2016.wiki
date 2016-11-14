@@ -4,9 +4,9 @@
 
 # Data sets for in-class exercises
 
- * [gene-expression-1sample](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/gene-expression-1sample.csv)
- * [gene-expression-2sample](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/gene-expression-2sample.csv)
- * [gene-expression-paired](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/gene-expression-paired.csv)
+ * [gene-expression-1sample.csv](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/gene-expression-1sample.csv)
+ * [gene-expression-2sample.csv](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/gene-expression-2sample.csv)
+ * [gene-expression-paired.csv](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/gene-expression-paired.csv)
 
 # Readings
 
