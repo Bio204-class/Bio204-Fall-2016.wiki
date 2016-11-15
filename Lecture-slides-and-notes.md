@@ -54,3 +54,5 @@
 * [[Lecture 27: t-distribution]]
 
 * [[Lecture 28: t-tests]]
+
+* [[Lecture 29: Statistical Power]]
