@@ -18,3 +18,7 @@ To save the R Markdown file locally, I recommend you right click and "Download l
    * [Preview of Problem Set 5](https://bio204-class.github.io/Bio204-Fall-2016/problem-set-05.html)
 
  * [[Problem Set 6]] -- due November 14
+
+
+ * [Problem Set 7](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/problem-sets/problem-set-07.Rmd) -- due November 21
+   * [Preview of Problem Set 7](https://bio204-class.github.io/Bio204-Fall-2016/problem-set-07.html)
