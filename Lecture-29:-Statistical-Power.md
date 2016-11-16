@@ -11,6 +11,6 @@
 
 
 
-# Problem Set 7 due 21 November 2016
+# Problem Set 7 
 
-  * See [Problem Sets](https://github.com/Bio204-class/Bio204-Fall-2016/wiki/Problem-sets)
+ * Due 21 November 2016
