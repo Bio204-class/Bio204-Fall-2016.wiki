@@ -1,0 +1,15 @@
+
+# Lecture material
+
+  * [Statistical Power](https://bio204-class.github.io/Bio204-Fall-2016/statistical-power)
+
+# Readings
+
+  * Krzywinski and Altman 2014. Points of significance: Analysis of variance and blocking. Nat Meth 11: 699-700. http://dx.doi.org/10.1038/nmeth.3005
+
+  * Motulsky, Chapts 17, 18, 19
+
+
+# Problem Set 8 
+
+ * Due 28 November 2016
