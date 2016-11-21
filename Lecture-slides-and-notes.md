@@ -56,3 +56,5 @@
 * [[Lecture 28: t-tests]]
 
 * [[Lecture 29: Statistical Power]]
+
+* [[Lecture 30: Intro to ANOVA]]
