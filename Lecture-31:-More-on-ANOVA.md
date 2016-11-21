@@ -1,7 +1,7 @@
 
 # Lecture material
 
-  * 
+  * [Anova Example Slides](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/slides/anova-example.pdf)
 
   * [knees.csv](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/datasets/knees.csv)
 
