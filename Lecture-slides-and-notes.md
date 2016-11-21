@@ -58,3 +58,5 @@
 * [[Lecture 29: Statistical Power]]
 
 * [[Lecture 30: Intro to ANOVA]]
+
+* [[Lecture 31: More on ANOVA]]
