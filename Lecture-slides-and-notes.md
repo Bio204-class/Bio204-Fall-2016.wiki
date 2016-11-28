@@ -60,3 +60,5 @@
 * [[Lecture 30: Intro to ANOVA]]
 
 * [[Lecture 31: More on ANOVA]]
+
+* [[Lecture 32: Regression revisted]]
