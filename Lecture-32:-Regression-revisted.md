@@ -5,9 +5,9 @@
 
 # Readings
 
-  * Krzywinski and Altman 2014. Points of significance: Analysis of variance and blocking. Nat Meth 11: 699-700. http://dx.doi.org/10.1038/nmeth.3005
+  * Krzywinski and Altman 2015. Points of significance: Simple linear regression. Nat Meth 12: 999–1000. http://dx.doi.org/10.1038/nmeth.3627
 
-  * Motulsky, Chapts 17, 18, 19
+  * OpenIntro Stats, Chap 7
 
 
 # Problem Set 9
