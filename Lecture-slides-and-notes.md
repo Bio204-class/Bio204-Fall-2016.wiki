@@ -61,4 +61,4 @@
 
 * [[Lecture 31: More on ANOVA]]
 
-* [[Lecture 32: Regression revisted]]
+* [[Lecture 32: Regression revisited]]
