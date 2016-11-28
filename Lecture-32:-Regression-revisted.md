@@ -1,7 +1,7 @@
 
 # Lecture material
 
-  * [Regression Revisited Lecture Notes](https://bio204-class.github.io/Bio204-Fall-2016/regression-revisted.html)
+  * [Regression Revisited Lecture Notes](https://bio204-class.github.io/Bio204-Fall-2016/regression-revisited.html)
 
 # Readings
 
