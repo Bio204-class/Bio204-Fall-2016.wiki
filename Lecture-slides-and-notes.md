@@ -62,3 +62,5 @@
 * [[Lecture 31: More on ANOVA]]
 
 * [[Lecture 32: Regression revisited]]
+
+* [[Lecture 33: Chi-squared test]]
