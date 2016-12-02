@@ -64,3 +64,5 @@
 * [[Lecture 32: Regression revisited]]
 
 * [[Lecture 33: Chi-squared test]]
+
+* [[Lecture 34: Randomization and Jackknifing]]
