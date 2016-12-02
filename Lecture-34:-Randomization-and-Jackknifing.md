@@ -1,7 +1,7 @@
 
 # Slides
 
-  * [Slides on Randomization and Jackknifing](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/slides/slides-resampling-jackknifing.pdf)
+  * [Slides on Randomization and Jackknifing](https://github.com/Bio204-class/Bio204-Fall-2016/raw/master/slides/slides-randomization-jackknifing.pdf)
 
 # Example data
 
