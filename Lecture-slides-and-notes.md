@@ -66,3 +66,5 @@
 * [[Lecture 33: Chi-squared test]]
 
 * [[Lecture 34: Randomization and Jackknifing]]
+
+* [[Lecture 35: Randomization, Jackknife, Bootstrap, cont]]
