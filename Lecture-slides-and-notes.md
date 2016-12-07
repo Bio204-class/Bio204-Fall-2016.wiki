@@ -68,3 +68,5 @@
 * [[Lecture 34: Randomization and Jackknifing]]
 
 * [[Lecture 35: Randomization, Jackknife, Bootstrap, cont]]
+
+* [[Lecture 36: Non-parametric methods]]
